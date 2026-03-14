@@ -1,0 +1,23 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.aravind:hiresmart >------------------------
+[INFO] Building hiresmart-backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ hiresmart ---
+[INFO] Deleting C:\Users\barav\.gemini\antigravity\scratch\hiresmart-frontend\hiresmart-backend\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ hiresmart ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ hiresmart ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 20 source files with javac [debug parameters release 17] to target\classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.484 s
+[INFO] Finished at: 2026-03-05T15:42:14+05:30
+[INFO] ------------------------------------------------------------------------
